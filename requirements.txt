@@ -1,0 +1,11 @@
+# --- Phase 0 foundation (data pipeline + backtest skeleton) ---
+pydantic>=2
+pydantic-settings>=2
+python-dotenv>=1
+pandas>=2
+pyarrow>=15
+numpy>=1.26,<2          # backtrader is unmaintained; numpy 2 breaks it. pin <2.
+yfinance>=0.2.40
+backtrader>=1.9.78
+alpaca-py>=0.30         # optional path; only used if Alpaca keys are set
+pytest>=8
